@@ -1,115 +1,55 @@
-<!-- HEADER BANNER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=Hey,%20I'm%20Javier&animation=fadeIn&type=waving&color=gradient&height=120&fontSize=40&fontColor=ffffff"/>
-</p>
+# Javier Urrecha
 
-<p align="center">
-  <b>Data Scientist • Machine Learning / AI Engineer</b><br/>
-  <i>Productionising ML &amp; GenAI systems</i>
-</p>
+**Data Scientist / AI Engineer** — London, England
 
-<!-- SOCIAL BADGES -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/javier-urrecha/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:javiergerardo7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=javyguz&color=blueviolet&style=for-the-badge&label=Profile+Views" alt="Profile views"/>
-</p>
+I build machine learning and LLM systems that run in production. Most of my work is
+commercial and lives in private repositories, so this profile is a starting point rather
+than a full record. Happy to talk through any of it.
 
-<!-- GIF -->
-<p align="center">
-  <img src="./assets/preview.gif" width="256" alt="Preview"/>
-</p>
+- 5+ years in applied ML; 3+ building LLM and agentic systems
+- Currently: Data Scientist / AI Engineer at Neoris
+- MSc Data Science (AI & Statistics), University of York — dissertation on causal
+  reinforcement learning
+- MicroMaster's in Statistics and Data Science, MIT (edX)
 
-<!-- ABOUT ME -->
-<h2 align="center">About Me</h2>
+[LinkedIn](https://www.linkedin.com/in/javier-urrecha/) · [javiergerardo7@gmail.com](mailto:javiergerardo7@gmail.com)
 
-```yaml
-name: Javier Urrecha
-role: Data Scientist | Machine Learning / AI Engineer
-location: York, England 🇬🇧
-experience: 5+ years building & productionising ML / GenAI systems
-current_thesis: Reinforcement Learning with Causality & Agentic Workflows
-currently_learning: MLOps
-ask_me_about: [Philosophy, Geopolitics, Anime, Artificial Intelligence]
-education: MSc Data Science (AI & Statistics) @ University of York
-```
+---
 
-<!-- TECH STACK -->
-<h2 align="center">Tech Stack</h2>
+## What I work on
 
-<p align="center"><b>Languages</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-</p>
+**Agentic systems and LLM applications.** Subject matter expert on an agentic architecture
+for automated analysis, covering orchestration, agent design, tool use and evaluation.
+Built RAG systems over internal document archives, a multi-agent pipeline for clinical
+report standardisation, and LLM-as-judge evaluation to decide whether any of it is good
+enough to ship.
 
-<p align="center"><b>Machine Learning &amp; Deep Learning</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square&logo=xgboost&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square&logo=lightgbm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-</p>
+**Production ML.** Reproducible pipelines on Databricks with CI/CD, drift monitoring and
+automated retraining. Feature stores for shared feature and metric definitions. Forecasting
+models for industrial processes, including a 28-day concrete compressive-strength model
+improved from 10% to under 5% MAPE.
 
-<p align="center"><b>GenAI &amp; LLM</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/RAG-6E56CF?style=flat-square&logo=databricks&logoColor=white"/>
-</p>
+**Data quality upstream of the model.** Evaluating whether a newly recorded variable
+actually carries signal, and projecting how much data needs to be collected, and over what
+period, before a model can rely on it.
 
-<p align="center"><b>MLOps &amp; Cloud</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-</p>
+---
 
-<p align="center"><b>Backend &amp; Apps</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-</p>
+## Stack
 
-<p align="center"><b>AI-Assisted Development</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenClaw-6E56CF?style=flat-square&logo=openai&logoColor=white"/>
-</p>
+`Python` `SQL` `PySpark` `Docker` `FastAPI` `Django` `React`
 
-<!-- GITHUB STATS -->
-<h2 align="center">GitHub Stats</h2>
+`LangChain` `LangGraph` `CrewAI` `OpenAI SDK` `Anthropic SDK` `Chroma` `RAG` `MCP`
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=javyguz&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javyguz&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+`scikit-learn` `XGBoost` `LightGBM` `PyTorch` `TensorFlow`
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=javyguz&theme=tokyonight&hide_border=true"/>
-</p>
+`Databricks (Unity Catalog, Feature Store, MLflow)` `AWS` `GCP` `GitHub Actions`
 
-<!-- FOOTER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
+`Claude Code` `Cursor`
+
+---
+
+## Selected repositories
+
+See pinned below. Note that these are personal and academic projects — my professional
+work is not public.
