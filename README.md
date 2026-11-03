@@ -2,12 +2,9 @@
 
 **Data Scientist / AI Engineer** — London, England
 
-I build machine learning and LLM systems that run in production. Most of my work is
-commercial and lives in private repositories, so this profile is a starting point rather
-than a full record. Happy to talk through any of it.
+I build machine learning and LLM systems that run in production.
 
 - 6+ years in applied ML; 3+ building LLM and agentic systems
-- Currently: Data Scientist / AI Engineer at Neoris
 - MSc Data Science (AI & Statistics), University of York — dissertation on causal
   reinforcement learning
 - MicroMaster's in Statistics and Data Science, MIT (edX)
