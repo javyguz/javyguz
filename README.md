@@ -6,7 +6,7 @@ I build machine learning and LLM systems that run in production. Most of my work
 commercial and lives in private repositories, so this profile is a starting point rather
 than a full record. Happy to talk through any of it.
 
-- 5+ years in applied ML; 3+ building LLM and agentic systems
+- 6+ years in applied ML; 3+ building LLM and agentic systems
 - Currently: Data Scientist / AI Engineer at Neoris
 - MSc Data Science (AI & Statistics), University of York — dissertation on causal
   reinforcement learning
